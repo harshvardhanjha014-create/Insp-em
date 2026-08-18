@@ -1,0 +1,12 @@
+{
+    "manifest_version": 3,
+    "name": "Insp'em, the motivator!",
+    "version": "1.0",
+    "icons": {
+        "16": "icon1.png"
+    },
+    "description": "My first Chrome extension",
+    "action": {
+        "default_popup": "index.html"
+    }
+}
