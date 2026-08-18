@@ -140,19 +140,6 @@ Pin the extension from the Chrome extensions menu and click its icon.
 
 ---
 
-## 📸 Preview
-
-_Add screenshots or a GIF of the extension here._
-
-For example:
-
-```markdown
-![Insp'em Preview](preview.png)
-```
-
-A short GIF showing the button being clicked and the quote/image changing would also make the repository more interesting.
-
----
 
 ## 🔮 Future Improvements
 
